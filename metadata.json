@@ -1,0 +1,6 @@
+{
+  "name": "Air Cargo Intelligence Platform",
+  "description": "An advanced Air Cargo Intelligence (ACIP) system for risk targeting, watchlist matching, and revenue protection, featuring interactive LangGraph workflow simulation and Gemini-powered smart intelligence analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

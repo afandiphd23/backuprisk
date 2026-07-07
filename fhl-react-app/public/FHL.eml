@@ -1,0 +1,50 @@
+Delivered-To: noorzarina.yaakob@customs.gov.my
+Received: by 2002:a05:6a10:d42d:b0:724:14d2:3021 with SMTP id fj45csp232606pxb;
+        Thu, 18 Jun 2026 19:54:19 -0700 (PDT)
+X-Forwarded-Encrypted: i=4; AFNElJ8n4oumDAl0JeFpLbKlKnPdwi9cJ7e3h2odIP0hmta1BY+pIBkKdzPjoKJaAFFB6OHuCDBXO+tpoQ49Q8M4Eu3/mA==@customs.gov.my
+X-Received: by 2002:a05:6214:da3:b0:8dd:5c2:59df with SMTP id 6a1803df08f44-8dea27313afmr8399736d6.14.1781837658855;
+        Thu, 18 Jun 2026 19:54:18 -0700 (PDT)
+ARC-Seal: i=3; a=rsa-sha256; t=1781837658; cv=pass;
+        d=google.com; s=arc-20240605;
+        b=Ta6e2z4RWiFh9HQ+hzbGzSk7Wpex22PF2/+aO8fQvHvcxGpI/d1zlXFzqDw5Rz9
+         mPZSg16y3S+6V365HEfrVPxquUXYfbdwhK8MpwtN01fCFsnkmaInLJk/06DNCFLjtGQr
+         hovc1eniYtWparoK2n+OSIypXWLXz20iWCP5oviqV38Fd6MzPRIYC8FNCDFYPpw5pF6x
+         nAokT+x3BjJ8Gc/MAuxrjCHgvH7WSBSJTPKIKDKNF2j09I82Q1ormfeegK9ft5Whcjd9
+         FbTqpOS9x+AG/kcxtZFDaX64k7UBzUenRAs575bI3BW8/t/FQM7EBHMQ2us5TNyYKq/n
+         yV0Q==
+ARC-Message-Signature: i=3; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=list-unsubscribe:list-archive:list-help:list-post:list-id
+         :mime-version:message-id:sender;
+        bh=MBR2oFY0Xcmco1jZCH95zfrOy+mHka3GjoyIz/YOg9w=;
+        fh=ctv+mUPuHFFKbRcW86p5IJuC+TpZQDJ8uLA+N0mVQ3Y=;
+        b=VG7sYGYyKyXzNoAyJNwxyMBLdx3pCDXZyCYiuYZxU5jXk2YfDPn+aWAfeT2SF49GN/
+         mxb5M/iDFSc8q2mT6kWgAJX8bBUDll19hEuQwxzR+jfWwXiuxlf5+ZWt6WHCCxg+fgBq
+         s5t4OulMyQRHdIs4m1ViMIBFgf5BFuYBkcma4Ty9xA33HF4hUoyr8M1X5wpWdUgOXJPB
+         fK8sRfNJoDPWrPnQJBD3eA222e2m0yv8J06OUucwkT3bjVtjm+gu8Zh1IHRBaxudAasz
+         V4XQkiLF3TWfbZo79L4lQeJzTueRZdJwVaJAVm6hsOxpFLSTUOW94n72jxADxugboeYY
+         d45g==;
+        dara=google.com
+ARC-Authentication-Results: i=3; mx.google.com;
+       arc=pass (i=2 spf=pass spfdomain=systems.teleport.asia dkim=pass dkdomain=systems.teleport.asia dmarc=pass fromdomain=teleport.asia);
+       spf=pass (google.com: domain of manifest.klia+bncbdvir7ftx4brbwo62liqmgqeuztlqvy@customs.gov.my designates 209.85.220.69 as permitted sender) smtp.mailfrom=manifest.klia+bncBDVIR7FTX4BRBWO62LIQMGQEUZTLQVY@customs.gov.my;
+       dmarc=fail (p=QUARANTINE sp=NONE dis=NONE arc=pass) header.from=teleport.asia;
+       dara=fail header.i=@customs.gov.my
+Return-Path: <manifest.klia+bncBDVIR7FTX4BRBWO62LIQMGQEUZTLQVY@customs.gov.my>
+
+FHL/4
+MBI/807-38205753SGNVIE/T107K1666
+HBS/6041350813/SGNVIE/107/K1666.0/107/FACELLE PAPERBO
+TXT/FACELLE PAPERBO
+HTS/481920
+/580790
+OCI/AT/CNE/T/EOS1000007770
+SHP/SCAVI JOINT STOCK COMPANY
+/NO 14  19A STREET  BIEN HOA INDUSTR
+/DONG NAI/DONG NAI
+/VN/897000
+CNE/NEW SYSTEMS HANDELS GMBH
+/MARIAHILFERSTRABE 32  1070 WIEN AUS
+/WIEN/VIENNA
+/AT/1070/TE/436766275773
+CVD/USD/PP/NVD/NCV/XXX
+
